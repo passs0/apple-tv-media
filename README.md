@@ -1,13 +1,12 @@
-<h1 align="center">AppleTVMedia</h1>
+<h1 align="center">Apple TV Media</h1>
 
 <p align="center">
   An Apple TV-inspired Android TV & Google TV WebDAV media player built on AndroidX Media3 / ExoPlayer.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-1.1.0-007AFF" alt="Version 1.1.0" />
   <img src="https://img.shields.io/badge/Android%20TV-API%2029%2B-black?logo=android" alt="Android TV API 29+" />
-  <img src="https://img.shields.io/badge/Media3-ExoPlayer%201.4.1-34C759" alt="Media3 ExoPlayer 1.4.1" />
+  <img src="https://img.shields.io/badge/Media3-ExoPlayer%201.4.1-007AFF" alt="Media3 ExoPlayer 1.4.1" />
 </p>
 
 ---
@@ -31,7 +30,7 @@
 | **▼ (Down)** | Unfocus controls back to timeline, or hide timeline & control dock |
 | **Back** | Close QR overlay, cancel scrub, dismiss Next Episode prompt, or exit player |
 
-## Build from source
+## Install
 
 Add your Android SDK path and optional default WebDAV credentials to `local.properties` (gitignored):
 
