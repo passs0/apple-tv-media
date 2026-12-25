@@ -15,10 +15,11 @@
 
 - **WebDAV library & TMDB metadata:** Streams movies and series directly from WebDAV with automatic TMDB artwork, descriptions, episode grouping, and local progress persistence.
 - **Preloaded scrubbing previews:** Samples up to 180 low-resolution (`200×112`) keyframes in parallel outward from the current playback position as soon as playback starts, then refines exact 5-second buckets on demand while scrubbing.
+- **Automatic Skip Intro:** Detects episode intro windows via MKV chapter parsing and IntroDB/TVmaze lookup, surfacing a floating **Skip Intro** pill during playback.
 - **Near-end Next Episode:** Surfaces a floating **Next Episode** pill in the last 45 seconds of an episode (plus a 5-second auto-next countdown at playback end).
-- **Paused screenshot + 10-minute QR share:** Captures the paused video frame **including rendered subtitles** via `PixelCopy`, serves it over a temporary local LAN HTTP server (`10` min TTL), and displays a QR code for instant phone download.
-- **Subtitles & audio:** Switch embedded subtitle and audio tracks, download subtitles from OpenSubtitles, and adjust subtitle timing sync (`±0.5s` / `±2.0s`).
-- **Trakt & launcher sync:** QR-based Trakt device authentication and scrobbling, plus Continue Watching broadcasts to [AppleTVLauncher](https://github.com/passs0/apple-tv-launcher).
+- **Paused screenshot + 10-minute QR share:** Captures the paused video frame including rendered subtitles, serves it over a temporary local LAN HTTP server (`10` min TTL), and displays a QR code for instant phone download.
+- **Subtitles & audio:** Switches embedded subtitle and audio tracks, downloads subtitles from OpenSubtitles, and adjusts subtitle timing sync (`±0.5s` / `±2.0s`).
+- **Trakt & launcher sync:** Supports QR-based Trakt device authentication and scrobbling, plus Continue Watching broadcasts and `appletvmedia://continue` deep-link resume with [AppleTVLauncher](https://github.com/passs0/apple-tv-launcher).
 
 ## Remote controls
 
@@ -28,7 +29,7 @@
 | **◀ / ▶** | Scrub timeline (`±10s`, accelerating when held) with thumbnail preview, or move between controls when the dock is open |
 | **▲ (Up)** | 1st press: show timeline & control dock (scrubbing stays active). 2nd press: focus controls (`Subtitles`, `Audio`, `Screenshot · QR`, `Next Episode`) |
 | **▼ (Down)** | Unfocus controls back to timeline, or hide timeline & control dock |
-| **Back** | Close QR overlay, cancel scrub, dismiss Next Episode prompt, or exit player |
+| **Back** | Close QR overlay, cancel scrub, close control dock, dismiss Skip Intro or Next Episode prompt, cancel auto-next countdown, or exit player |
 
 ## Install
 
@@ -53,4 +54,4 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 
 - Built on [androidx/media](https://github.com/androidx/media) (Media3 / ExoPlayer) with [OkHttp](https://square.github.io/okhttp/) and [ZXing](https://github.com/zxing/zxing).
 - Companion player for [passs0/apple-tv-launcher](https://github.com/passs0/apple-tv-launcher).
-- Built with [Google Antigravity](https://antigravity.google) — AI-written code and UI, steered and tested by hand.
+- Built with [Google Antigravity](https://antigravity.google) — 100% AI-written code and UI, steered and tested by hand.
