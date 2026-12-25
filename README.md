@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android%20TV-API%2029%2B-black?logo=android" alt="Android TV API 29+" />
-  <img src="https://img.shields.io/badge/Media3-ExoPlayer%201.4.1-007AFF" alt="Media3 ExoPlayer 1.4.1" />
+  <img src="https://img.shields.io/badge/Media3-ExoPlayer%201.11.2-007AFF" alt="Media3 ExoPlayer 1.11.2" />
 </p>
 
 ---
